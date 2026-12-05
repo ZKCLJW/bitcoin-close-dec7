@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "Bitcoin closes December 7 at $44,250: the flush to $40,843 marks the capitulation low, dip buyers defend $43,000 into the weekend, and thin Sunday flows grind price back toward the $45,000 shelf without reclaiming it.";
+  "Bitcoin closes December 7 at $44,250: the flush to $40,843 marks the capitulation low, dip buyers defend $43,000 into the weekend, and thin weekend flows grind price back toward the $45,000 shelf without reclaiming it.";
 
 if (TEXT.length < 1 || TEXT.length > 240) {
   throw new Error(`entry must be 1..240 characters, got ${TEXT.length}`);
